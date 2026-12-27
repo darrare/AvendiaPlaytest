@@ -46,6 +46,15 @@ Here is what we are currently focusing on for upcoming test builds:
 
 ## 📋 Changelog
 
+### v0.1.1-alpha (2026-12-26)
+
+#### New Features
+- **Debug menu:** this is a test build, so you can open debug tools from **Settings → Debug menu**, and test maps are available.
+  - **Careful:** the debug options include wiping your save.
+  - If you use debug tools, please say so in any bug or balance report.
+
+There are no gameplay changes or bug fixes in this build. Install it over `v0.1.0-alpha` to keep your save.
+
 ### v0.1.0-alpha (2026-12-26)
 
 #### New Features
