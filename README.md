@@ -23,7 +23,7 @@ Please check this list before submitting a bug report—we are already aware of 
 
 ## 🐛 Reporting Bugs & Feedback
 Found a crash, visual glitch, or balance issue? 
-* Open a **[New Bug Report](https://github.com/darrare/AvendiaPlaytest/issues/new)** (or click the **Issues** tab above).
+* Open a **[New Bug Report](https://github.com/darrare/AvendiaPlaytest/issues)** (or click the **Issues** tab above).
 * Check existing open issues first to see if someone else already reported it—if so, leave a thumbs-up or add extra details in a comment!
 
 ---
