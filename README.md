@@ -3,7 +3,7 @@
 Welcome to the playtest repository for **Avendia**! This repo hosts the latest Android test builds and serves as our central bug tracker.
 
 ## 📥 Download Latest Build
-Grab the newest `.apk` directly from the **[Latest Release](https://github.com/darrare/AvendiaPlaytest)** page under **Assets**.
+Grab the newest `.apk` directly from the **[Latest Release](https://github.com/darrare/AvendiaPlaytest/releases/latest)** page under **Assets**.
 
 ### How to Install on Android
 1. On your Android device, tap the link above and download the `.apk` file from the **Assets** dropdown at the bottom of the release notes.
@@ -45,3 +45,18 @@ Here is what we are currently focusing on for upcoming test builds:
 
 
 ## 📋 Changelog
+
+### v0.1.0-alpha (2026-12-26)
+
+#### New Features
+- **Four classes:** Warrior, Mage, Rogue and Hunter, each with its own skills and talent tree.
+- **World 1 (levels 1–50):** a tutorial, Greenhollow Village and a road of 20 maps, with a final trial behind a sealed door.
+- **Rescue the craftsmen:** defeat bosses on side branches to open new crafting stations in town.
+- **Crafting:** craft gear sets, improve them at the Anvil, brew at the Cauldrons, and trap and cook at the Trapper's Camp.
+- **Gathering:** six professions that level up as you use them.
+- **Roster:** play several heroes who share a bank and materials.
+- **Auto Mode and offline gains:** your heroes can fight or gather for you, and earn while you're away.
+- **Long-term goals:** Bestiary levels, harder boss tiers, contracts, achievements and titles.
+- **Touch controls** for Android phones.
+
+*Art and sound are placeholders. This is an early alpha, so a save wipe may be needed later.*
