@@ -14,11 +14,34 @@ Grab the newest `.apk` directly from the **[Latest Release](https://github.com/d
 
 ---
 
+## ⚠️ Known Issues & Placeholders
+Please check this list before submitting a bug report—we are already aware of these items and are actively working on them:
+
+* **Placeholder Art & Animations:** Many character sprites, enemy models, icons, and UI elements are currently temporary assets and will be replaced in upcoming updates.
+* **Audio / SFX:** Sound effects and background music are still work-in-progress or missing in several areas.
+* **Save Compatibility:** Major balance or progression updates during the beta may occasionally require a save wipe (we will note this in the Changelog if it happens).
+
 ## 🐛 Reporting Bugs & Feedback
 Found a crash, visual glitch, or balance issue? 
 * Open a **[New Bug Report](https://github.com/darrare/AvendiaPlaytest/issues/new)** (or click the **Issues** tab above).
 * Check existing open issues first to see if someone else already reported it—if so, leave a thumbs-up or add extra details in a comment!
 
 ---
+
+## 🗺️ Beta Roadmap
+Here is what we are currently focusing on for upcoming test builds:
+
+### 🔨 In Progress (Next Up)
+* Core combat feel, skill responsiveness, and 1st-job balance tuning
+* Replacing temporary placeholder art and UI icons
+* Fixing high-priority crashes and soft-locks reported by testers
+
+### 📅 Planned for Later Beta Builds
+* Additional maps, monster varieties, and boss encounters
+* Sound effects, ambient audio, and music tracks
+* Expanded progression systems and quality-of-life settings
+
+---
+
 
 ## 📋 Changelog
