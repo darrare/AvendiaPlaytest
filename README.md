@@ -1,4 +1,4 @@
-# Avendia — Closed Beta Playtest
+# Avendia — Closed Alpha Playtest
 
 Welcome to the playtest repository for **Avendia**! This repo hosts the latest Android test builds and serves as our central bug tracker.
 
