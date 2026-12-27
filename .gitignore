@@ -1,0 +1,24 @@
+# Compiled Android & Build Binaries
+*.apk
+*.aab
+*.ipa
+*.exe
+*.zip
+builds/
+dist/
+
+# Signing Keys & Secrets (Safety Net)
+*.keystore
+*.jks
+*.p12
+*.pem
+.env*
+
+# OS & Editor Clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
