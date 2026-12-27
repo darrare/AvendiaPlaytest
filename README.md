@@ -1,9 +1,9 @@
 # Avendia — Closed Alpha Playtest
 
-Welcome to the playtest repository for **Avendia**! This repo hosts the latest Android test builds and serves as our central bug tracker.
+Welcome to the playtest repository for **Avendia**! This repo hosts the latest Android and Windows test builds and serves as our central bug tracker.
 
 ## 📥 Download Latest Build
-Grab the newest `.apk` directly from the **[Latest Release](https://github.com/darrare/AvendiaPlaytest/releases/latest)** page under **Assets**.
+Grab the newest `.apk` (Android) or `.exe` (Windows) directly from the **[Latest Release](https://github.com/darrare/AvendiaPlaytest/releases/latest)** page under **Assets**.
 
 ### How to Install on Android
 1. On your Android device, tap the link above and download the `.apk` file from the **Assets** dropdown at the bottom of the release notes.
@@ -11,6 +11,11 @@ Grab the newest `.apk` directly from the **[Latest Release](https://github.com/d
 3. If prompted, tap **Settings** and enable **Allow from this source** for your browser or file manager.
 4. If Google Play Protect shows a warning (normal for early indie builds not yet on the Play Store), tap **More details** → **Install anyway**.
 5. *Updating:* As long as you install the new APK over the existing app without uninstalling first, your save data will carry over.
+
+### How to Play on Windows
+1. Download the `.exe` file from the **Assets** dropdown at the bottom of the release notes (64-bit Windows 10 or 11). There is nothing to install.
+2. Double-click it to play. If Windows SmartScreen shows a warning (normal for early indie builds that are not code-signed), click **More info** → **Run anyway**.
+3. *Updating:* Download the new `.exe` and delete the old one. Your save is stored separately and will carry over. Android and Windows saves are not shared.
 
 ---
 
@@ -45,6 +50,36 @@ Here is what we are currently focusing on for upcoming test builds:
 
 
 ## 📋 Changelog
+
+### v0.1.2-alpha (2026-12-27)
+
+**Before you update:** a new character is recommended. Your save still loads, but old gear keeps its old stats, which don't fit the new balance. Because the talent trees changed, you may also find your talent points refunded.
+
+#### New Features
+- **Windows version:** play on a 64-bit Windows PC. Download the `.exe` and run it, no installation needed. Android and Windows saves are separate.
+- **New talent branches:** every class now has a branch for groups, one for bosses and a third with its own style. New branches include Colossal Cleave (Warrior) and Fire Arrows, Sniper and Ricochet (Hunter). The Mage's Arcane branch now echoes your big spells.
+- **New skills:** the Rogue's Shadow Dash replaces Grapple, and the Hunter's Arrow Rain replaces Field Device. The Hunter's Vault now fires arrows.
+- **Clan Hall:** rescue Clanmaster Rowan (Lv. 35) for job banners and four upgrades that help all your heroes.
+- **Station power upgrades:** spend materials on six lasting upgrades, such as damage, health and gear strength, for every hero.
+- **Daily boss chests:** one per day for each boss, with up to 3 saved.
+- **12 boss augments:** rare permanent bonuses to loot, gathering, crafting and idle time.
+- **Short damage numbers** (such as 11.3k), on by default. You can switch them off in Settings.
+
+#### Balance & Gameplay Changes
+- **Bosses:** standing on a platform no longer keeps you safe. Bosses leap, aim at you or break platforms, and they take no damage from outside the arena.
+- **Boss aura:** all healing you receive is halved during a boss fight.
+- **Monsters:** tougher, harder-hitting and in larger groups on the road maps.
+- **Leveling:** slower after Lv. 20. Lv. 50 should take about 50 hours, and later maps need more kills to open.
+- **Classes:** damage is now much closer between classes. The Mage spends Mana in bursts, then recovers.
+- **Stats:** Haste speeds up attacks and casts, and the new Tempo shortens cooldowns. Life on Hit is now Life on Kill. Gear and gems give less crit.
+- **Crafting:** choose a gear slot and pick a guaranteed stat. Catalysts, lures and transmuting are gone.
+- **Masterworking:** all gear can reach +20, and upgrades are worth more.
+- **Rescues:** craftsmen now return at different points: Bench and Anvil at Lv. 11, Camp at 16, Cauldrons at 23.
+- **Bags:** bag upgrades now apply to all your heroes.
+- **Idle gains:** now 20% of what your hero really earns in Auto Mode. The Roster shows the numbers.
+- **Auto Mode:** you can now set whether Auto uses your mobility skill as an attack or only to reach far targets.
+
+*This is a test build with debug tools under **Settings → Debug menu**, including one that wipes your save. If you use them, please say so in your reports.*
 
 ### v0.1.1-alpha (2026-12-26)
 
