@@ -51,6 +51,48 @@ Here is what we are currently focusing on for upcoming test builds:
 
 ## 📋 Changelog
 
+### v0.1.3-alpha (2026-12-28)
+
+**Before you update:** your save still loads, but a new character is recommended, because skills, talents and gear changed a lot. Your talent points are refunded once, and a second ring goes back to your bag.
+
+#### New Features
+- **New talent trees:** each branch now has two lanes you can switch between halfway, with more talents that change how you play.
+- **New utility skills at Lv. 12:** the Warrior's Chain Pull drags enemies to you, the Mage's Starfall hits everything on screen, and the Rogue's Death Mark marks enemies on its own. The Hunter keeps Arrow Rain.
+- **Mr. Moneybags:** rescue him from the Suncrest Moth (Lv. 33) to buy six endless upgrades with gold.
+- **Trinkets:** a new gear slot with a random damage stat. It replaces the second ring.
+- **Time Crystals:** use one to get an hour of idle gains at once.
+- **Rare gear bonuses:** some pieces can roll a special line, such as an extra mobility charge or an extra projectile.
+- **Map Mastery on the World Map:** see each map's stars, rewards and progress.
+
+#### Balance & Gameplay Changes
+- **Skill bar:** five buttons, each with a fixed job. Skills are no longer moved around.
+- **Gear drops:** monsters drop gear far less often, and only their own special pieces, in any rarity. No stat raises the chance.
+- **Gold:** all your heroes now share one wallet.
+- **Long-term upgrades:** station, Clan Hall and hawk upgrades now have 200 ranks. Each monster in the Bestiary has ten.
+- **Rescues:** Rowan and the Clan Hall now come at Lv. 16. Hale comes at Lv. 35, but parts of the camp work before that.
+- **Hero slots:** they now open from the combined levels of all your heroes.
+- **Maps:** monsters stand on almost every platform, and all monsters on a map share one level. Wind columns and bounce mushrooms are gone; ladders replace them.
+- **Teleporting:** a road map opens for teleport as soon as you reach its kill count.
+- **Leveling:** Lv. 10–19 need 30% less EXP.
+- **Overkill:** it takes more power to count one defeat as several.
+- **Gathering:** monsters ignore you and can't hurt you while you gather.
+- **Idle gains:** heroes left in a town or boss room earn nothing. To earn from gathering, leave your hero while they are gathering.
+- **Switching heroes:** cooldowns, health and the potion timer are kept, and time away counts.
+- **Daily resets:** bounties and boss chests now reset at midnight your time.
+- **Potions:** auto-heal now starts at 80% health for every hero. You can change it.
+- **Hunter:** crossbows are now bows.
+
+#### Bug Fixes
+- Auto Mode no longer struggles with jumps when your hero is fast.
+- Auto Mode no longer uses Phase Blink or Skybreaker Leap when you have switched them off.
+- Mage and Hunter basic attacks hit the monster right in front of you first.
+- Your potion auto-heal setting is now remembered after a restart.
+- A rescued captive's `?` shows as soon as the cage opens.
+- Clan and boss augment cards no longer pause the game.
+- Buying Clan Hall upgrades should feel smoother.
+
+*This is a test build with debug tools under **Settings → Debug menu**, including one that wipes your save and a new test multiplier for EXP, gold and drops. If you use them, please say so in your reports.*
+
 ### v0.1.2-alpha (2026-12-27)
 
 **Before you update:** a new character is recommended. Your save still loads, but old gear keeps its old stats, which don't fit the new balance. Because the talent trees changed, you may also find your talent points refunded.
