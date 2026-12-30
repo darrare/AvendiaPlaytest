@@ -51,6 +51,40 @@ Here is what we are currently focusing on for upcoming test builds:
 
 ## 📋 Changelog
 
+### v0.1.4-alpha (2026-12-29)
+
+**Before you update:** your save still loads. Talent points stay where they are, but most special talents now do something else, so look through your tree. Resetting it is free.
+
+#### New Features
+- **Rebuilt talents:** 159 talents across all classes and jobs were redesigned. The big ones now change how you play, and the smaller ones build on them.
+- **Potion belt:** potions never run out. They recharge over time and when you defeat enemies, and your hero drinks them automatically. New potions include Second Wind, Quicksilver, Chain Brew and the Giant's Draught.
+- **Skill labels:** every skill shows labels such as Melee, Projectile or Area, and every talent shows which of your skills it works with.
+- **Quicker talent changes:** double-tap a basic talent to fill it.
+- **Auto Mode per spec:** each of a hero's two specs keeps its own Auto Mode settings.
+- **Combat log:** record your damage from Options, for boss fights only if you like.
+
+#### For Testing Only: 2nd Jobs
+- Eight 2nd jobs, two per class, with levels up to 100. **They are not part of the original release** and may change or disappear.
+- Beat the Corrupted Arbiter and finish the story to meet Warden Tamsin in the village, or use **Pass the 2nd Job Trial** in the Debug menu.
+
+#### Balance & Gameplay Changes
+- **Smaller skills:** many class skills hit a smaller area or fewer enemies, and Mage skills cost less Mana. Big areas now come from your build.
+- **Starfall** hits the five closest enemies instead of the whole screen, and **Arrow Rain** covers one platform.
+- **Earthshatter** hits the toughest enemy in front of you hardest.
+- **Shadow Dash** rests for half a second after each dash.
+- **Rogue finishers** grow stronger with every extra Combo Point.
+- **Talents** no longer give endless dashes.
+- **Monsters** now return in waves across the whole map.
+- **Map Mastery:** 20 stars per map, with bonuses that count only on that map.
+- **Mega-Crits** hit harder.
+- **Long-term upgrades** rotate through all material tiers, so older maps stay useful.
+- **Gear comparison** now ignores upgrades and gems, so it is easier to read.
+
+#### Bug Fixes
+- Three talents that promised an extra dash charge now give it.
+
+*This is a test build with debug tools under **Settings → Debug menu**. Some of them replace or wipe your save. If you use them, please say so in your reports.*
+
 ### v0.1.3-alpha (2026-12-28)
 
 **Before you update:** your save still loads, but a new character is recommended, because skills, talents and gear changed a lot. Your talent points are refunded once, and a second ring goes back to your bag.
