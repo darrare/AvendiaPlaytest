@@ -51,6 +51,37 @@ Here is what we are currently focusing on for upcoming test builds:
 
 ## 📋 Changelog
 
+### v0.1.5-alpha (2026-12-31)
+
+**Before you update:** your save still loads. Loose gems turn into Gem Fragments, and your old Anvil damage and Cauldron health ranks move into the new Prism.
+
+#### New Features
+- **A new look:** the whole interface is now painted, from the windows and icons to the world map.
+- **Rifts:** an endless solo challenge. Fight through four kinds of monsters, then beat the guardian for all the rewards.
+- **Codex:** a book that explains stats, skills, materials, monsters and rules.
+- **The Prism:** spend Gem Fragments at the Anvil to make all your heroes stronger.
+- **Station upgrades:** the Anvil, Crafting Bench and Cauldron each have their own upgrades.
+- **Play while Auto Mode is on:** just move, jump or click. Auto continues when you let go.
+- **Change your keys** in Options, and save or load a copy of your account.
+
+#### Balance & Gameplay Changes
+- Gems cost only Gem Fragments and are raised right inside your gear.
+- Salvaging gear gives Gem Fragments and shows what you got.
+- Gear icons show their gem sockets.
+- The Roster shows all eight heroes on one screen.
+- The skill tree now runs from left to right.
+- The bank has filters.
+
+#### Bug Fixes
+- Windows no longer overlap at the largest interface size.
+- Windows and cards no longer change size when you switch tabs or buy upgrades.
+- The health, resource and EXP bars are no longer oversized during the tutorial.
+
+#### For Testing Only: 2nd Jobs
+- The eight 2nd jobs are still test content. They are not part of the original release and may change or disappear.
+
+*This is a test build with debug tools under **Options → Debug menu**. Some of them replace or wipe your save. If you use them, please say so in your reports.*
+
 ### v0.1.4-alpha (2026-12-29)
 
 **Before you update:** your save still loads. Talent points stay where they are, but most special talents now do something else, so look through your tree. Resetting it is free.
